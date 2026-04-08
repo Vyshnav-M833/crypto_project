@@ -1,0 +1,9 @@
+Image,Message,Password,Adaptive_Better,Adaptive_PSNR,Baseline_PSNR,Adaptive_MSE,Baseline_MSE,Adaptive_SSIM,Baseline_SSIM,Adaptive_Score,Baseline_Score
+cryptoinp3.jpeg,[Image 1 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img1@Pass2026!,True,72.6855,73.0904,0.003504,0.003192,0.999999,0.999988,0.890742,0.760841
+cryptoinp4.jpeg,[Image 2 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img2@Pass2026!,True,72.2031,73.1594,0.003915,0.003142,0.999999,0.999989,0.888812,0.773402
+cryptoinp6.jpg,[Image 3 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img3@Pass2026!,True,82.0619,81.3459,0.000404,0.000477,1.000000,0.999991,0.928248,0.805938
+cryptoinp7.jpg,[Image 4 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img4@Pass2026!,True,79.2330,79.5072,0.000776,0.000728,1.000000,0.999994,0.916932,0.771896
+cryptoinp8.jpeg,[Image 5 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img5@Pass2026!,True,73.4466,73.3215,0.002940,0.003026,0.999999,0.999985,0.893786,0.768963
+cryptoinp9.jpg,[Image 6 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img6@Pass2026!,True,79.8096,79.7474,0.000679,0.000689,1.000000,0.999997,0.919238,0.786045
+cryptoinp10.jpeg,[Image 7 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img7@Pass2026!,True,72.5799,73.3877,0.003590,0.002981,0.999999,0.999994,0.890319,0.772112
+cryptoinp5.jpg,[Image 8 | Variant 1] Short research payload for adaptive vs baseline comparison.,Img8@Pass2026!,True,80.3247,80.5012,0.000603,0.000579,1.000000,0.999997,0.921299,0.793861

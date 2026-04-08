@@ -1,0 +1,9 @@
+======================================================================
+RECEIVER VERIFICATION REPORT
+======================================================================
+
+Adaptive decrypt success: True
+Adaptive message: liked
+
+Baseline decrypt success: True
+Baseline message: liked

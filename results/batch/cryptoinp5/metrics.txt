@@ -1,0 +1,17 @@
+======================================================================
+STEGANOGRAPHY PERFORMANCE METRICS
+======================================================================
+
+ADAPTIVE LSB:
+  MSE:  0.0006
+  PSNR: 80.32 dB
+  SSIM: 1.0000
+
+BASELINE LSB:
+  MSE:  0.0006
+  PSNR: 80.50 dB
+  SSIM: 1.0000
+
+COMPARISON:
+  PSNR Δ: -0.18 dB
+  MSE Δ:  -4.1%

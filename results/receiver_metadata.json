@@ -1,0 +1,13 @@
+{
+  "cover_image_path": "C:\\Users\\vyshn\\Downloads\\cryptoinp15.jpeg",
+  "adaptive": {
+    "total_bits": 328,
+    "seed": 139,
+    "edge_threshold": 0.4,
+    "strong_edge_threshold": 0.7
+  },
+  "baseline": {
+    "total_bits": 328,
+    "seed": 42
+  }
+}
